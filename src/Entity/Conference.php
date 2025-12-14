@@ -24,6 +24,9 @@ class Conference
     #[ORM\Column]
     private ?bool $isInternational = null;
 
+    #[ORM\Column(length: 255)]
+    private ?string $slug = null;
+
     /**
      * @var Collection<int, Comment>
      */
